@@ -1,0 +1,6 @@
+{
+  "name": "VidyaGuide AI",
+  "description": "AI-powered student career guidance and Career Readiness Evidence Tracker platform by Team PathMakers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

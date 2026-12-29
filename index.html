@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VidyaGuide AI — Evidence-Based Student Career Guidance</title>
+    <meta
+      name="description"
+      content="VidyaGuide AI by Team PathMakers is a secure, evidence-first student career guidance platform built around your resume, skills, learning roadmap, and verified readiness."
+    />
+    <meta property="og:title" content="VidyaGuide AI — Evidence-Based Student Career Guidance" />
+    <meta
+      property="og:description"
+      content="VidyaGuide AI by Team PathMakers helps students track career readiness with transparent evidence instead of guesswork."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('vidyaguide-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-[#172554] dark:bg-[#0B1224] dark:text-[#F1F5F9] antialiased selection:bg-[#6D5AE6]/20 selection:text-[#172554] dark:selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
